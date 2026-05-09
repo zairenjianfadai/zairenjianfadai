@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>VibePick</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="onboarding-overlay" class="hidden">
+    <div class="onboarding-card">
+      <h2>欢迎来到 VibePick</h2>
+      <p>输入你的城市，让环境为你挑选音乐</p>
+      <input type="text" id="city-input" placeholder="城市（例如：北京、上海）">
+      <select id="lang-input">
+        <option value="中文">中文</option>
+        <option value="English">English</option>
+        <option value="日本語">日本語</option>
+      </select>
+      <button id="save-btn">解锁氛围</button>
+    </div>
+  </div>
+
+  <div id="app-container">
+    <div id="text-display">滑动琴弦，解锁氛围</div>
+    <div id="strings-container">
+      <div id="sound-hole"></div>
+      <div class="string" data-index="1"></div>
+      <div class="string" data-index="2"></div>
+      <div class="string" data-index="3"></div>
+      <div class="string" data-index="4"></div>
+      <div class="string" data-index="5"></div>
+      <div class="string" data-index="6"></div>
+    </div>
+  </div>
+
+  <iframe id="bilibili-player" style="position:absolute;width:0;height:0;opacity:0;pointer-events:none;" allow="autoplay"></iframe>
+
+  <script src="app.js"></script>
+</body>
+</html>
